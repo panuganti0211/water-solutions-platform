@@ -1,0 +1,22 @@
+{
+  "name": "water-solutions-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dynamic Water Solutions Product Catalogue & Lead Management Platform",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "build": "npm run build --workspace=server && npm run build --workspace=client",
+    "seed": "npm run seed --workspace=server",
+    "setup:admin": "npm run setup:admin --workspace=server",
+    "test": "npm run test --workspace=server && npm run test --workspace=client"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
